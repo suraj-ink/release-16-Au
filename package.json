@@ -5,7 +5,7 @@
   "description": "global package",
   "private": true,
   "scripts": {
-"start": "concurrently \"npm --workspace app/frontend run start\" \"npm --workspace app/server run start\" \"npm --workspace app/mocks run start:wiremock\"",
+    "start": "concurrently \"npm --workspace app/frontend run start\" \"npm --workspace app/server run start\" \"npm --workspace app/mocks run start:wiremock\"",
     "build:frontend": "npm --workspace app/frontend run build",
     "build:server": "npm --workspace app/server run build",
     "build": "npm run build:server && npm run build:frontend",
