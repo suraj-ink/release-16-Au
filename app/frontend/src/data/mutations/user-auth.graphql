@@ -1,0 +1,26 @@
+mutation SignIn($username: String, $password: String) {
+  signIn(username: $username, password: $password) {
+    user {
+      id
+      name
+      email
+      image
+    }
+    token
+  }
+}
+mutation SignUp($userInfo: SignUpInput) {
+  signUp(userInfo: $userInfo) {
+    message
+  }
+}
+
+mutation GenerateApiKey($days: Int) {
+  generateApiKey(days: $days) {
+    key
+    expiredAt
+  }
+}
+mutation RevokeApiKey {
+  revokeApiKey
+}

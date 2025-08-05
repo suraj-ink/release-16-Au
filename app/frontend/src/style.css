@@ -1,0 +1,8 @@
+/* styles.css */
+.menu-item {
+  margin-bottom: 12px; /* Adjust the spacing between menu items */
+}
+
+.bold-grid-header {
+  font-weight: bold;
+}

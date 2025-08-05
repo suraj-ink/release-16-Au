@@ -1,0 +1,8 @@
+{
+  "token": "mocked-token-abc123",
+  "user": {
+    "id": "mock-user-id",
+    "email": "muskan@example.com",
+    "name": "Muskan Chaudhary"
+  }
+}

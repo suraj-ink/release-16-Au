@@ -1,0 +1,16 @@
+{
+  "name": "mocks",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start:wiremock": "wiremock --port 8081 --verbose --global-response-templating --root-dir=./src",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "VPB",
+  "license": "ISC",
+  "description": "This is a mock package.json file for testing purposes.",
+  "dependencies": {
+    "wiremock": "^3.13.1"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "viral-thread-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "global package",
+  "private": true,
+  "scripts": {
+"start": "concurrently \"npm --workspace app/frontend run start\" \"npm --workspace app/server run start\" \"npm --workspace app/mocks run start:wiremock\"",
+    "build:frontend": "npm --workspace app/frontend run build",
+    "build:server": "npm --workspace app/server run build",
+    "build": "npm run build:server && npm run build:frontend",
+    "generate:frontend": "npm --workspace app/frontend run generate",
+    "generate:server": "npm --workspace app/server run generate",
+    "generate": "npm run generate:server && npm run generate:frontend",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "workspaces": [
+    "app/frontend",
+    "app/server",
+    "app/mocks"
+  ],
+  "keywords": [],
+  "author": "VPB",
+  "license": "ISC",
+  "packageManager": "npm@10.9.2",
+  "devDependencies": {
+    "@types/express-serve-static-core": "^5.0.7",
+    "@types/graphql": "^14.5.0",
+    "concurrently": "^9.2.0",
+    "cross-env": "^7.0.3",
+    "prettier": "^3.6.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "request": {
+    "method": "OPTIONS",
+    "url": "/api/v1/bff"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Methods": "POST, GET, OPTIONS",
+      "Access-Control-Allow-Headers": "*"
+    }
+  }
+}

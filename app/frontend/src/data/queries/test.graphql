@@ -1,0 +1,12 @@
+query HelloTest($name: String) {
+  helloTest(name: $name) {
+    say
+  }
+}
+
+query GetApiKey {
+  getApiKey {
+    key
+    expiredAt
+  }
+}

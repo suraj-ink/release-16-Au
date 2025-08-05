@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/api/v1/auth/user/signin",
+    "bodyPatterns": [
+      { "matchesJsonPath": "$[?(@.username == 'unknownuser@example.com')]" }
+    ]
+  },
+  "response": {
+    "status": 404,
+    "bodyFileName": "auth/signin_user_not_found.json",
+    "headers": {
+      "Content-Type": "application/json",
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Methods": "POST, GET, OPTIONS",
+      "Access-Control-Allow-Headers": "*"
+    }
+  }
+}

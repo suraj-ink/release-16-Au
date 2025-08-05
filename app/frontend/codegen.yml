@@ -1,0 +1,13 @@
+overwrite: true
+schema: "http://localhost:5000/api/v1/bff"
+documents: "src/data/**/*.graphql"
+generates:
+  src/__generated__/graphql.tsx:
+    plugins:
+      - "typescript"
+      - "typescript-operations"
+      - "typescript-react-apollo"
+    config:
+      withHooks: true
+      withHOC: false
+      withComponent: false  

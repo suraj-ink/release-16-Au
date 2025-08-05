@@ -1,0 +1,52 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "main": "server.ts",
+  "scripts": {
+    "start": "nodemon --delay 2s --exec ts-node src/server.ts",
+    "generate": "graphql-codegen",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@apollo/datasource-rest": "^6.4.1",
+    "@apollo/server": "^4.12.2",
+    "@graphql-codegen/cli": "^5.0.7",
+    "@graphql-codegen/typescript": "^4.1.6",
+    "@graphql-codegen/typescript-resolvers": "^4.5.1",
+    "@graphql-tools/merge": "^8.4.2",
+    "@graphql-tools/schema": "^9.0.19",
+    "@types/body-parser": "^1.19.6",
+    "@types/winston": "^2.4.4",
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.0",
+    "express": "^4.21.2",
+    "graphql": "^16.11.0",
+    "graphql-depth-limit": "^1.1.0",
+    "graphql-middleware": "^6.1.35",
+    "graphql-no-alias": "^3.0.3",
+    "graphql-query-complexity": "^1.1.0",
+    "graphql-rate-limit": "^3.3.0",
+    "graphql-tools": "^9.0.18",
+    "graphql-upload": "^17.0.0",
+    "graphql-upload-minimal": "^1.6.1",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/graphql": "^14.2.3",
+    "@types/graphql-depth-limit": "^1.1.6",
+    "@types/graphql-query-complexity": "^0.1.4",
+    "@types/graphql-upload": "^17.0.0",
+    "@types/node": "^24.0.13",
+    "nodemon": "^3.1.10",
+    "ts-loader": "^9.5.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
