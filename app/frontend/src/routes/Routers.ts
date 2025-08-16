@@ -17,6 +17,10 @@ import PageNotFound from "../pages/PageNotFound";
 // import SenderIdsPage from "../pages/senderid/SenderIdsPage";
 // import ApiIntegrationPage from "../pages/integration/ApiIntegrationPage";
 
+ import Filter from "../pages/Filter/Filter";
+ import InfluencerMapping  from "../pages/InfluencerMapping/InfluencerMapping"
+ import ShowingPlatform from "../pages/ShowingPlatform/ShowingPlatform" 
+
 export const Router = createBrowserRouter([
   {
     Component: App,
@@ -59,6 +63,18 @@ export const Router = createBrowserRouter([
       {
         path: "/sign-in",
         Component: SignIn,
+      },
+             {
+        path: "/Filter",
+        Component: Filter,
+      },
+       {
+        path: "/InfluencerMapping",
+        Component: InfluencerMapping ,
+      },
+      {
+        path: "/ShowingPlatform",
+        Component: ShowingPlatform ,
       },
       {
         path: "/sign-up",
